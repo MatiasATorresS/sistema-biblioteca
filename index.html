@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biblioteca Nova | Inicio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/dashboard.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body data-page="home">
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegación principal">
+        <a class="brand" href="index.html"><span>BN</span><strong>Biblioteca Nova</strong></a>
+        <nav class="nav-list">
+          <a href="dashboard.html">Dashboard</a><a href="libros.html">Libros</a><a href="usuarios.html">Usuarios</a><a href="prestamos.html">Préstamos</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle>🌙 Modo oscuro</button>
+      </aside>
+      <main class="content hero">
+        <section class="hero-card">
+          <p class="eyebrow">Sistema de Gestión de Biblioteca</p>
+          <h1>Administra libros, usuarios y préstamos desde un panel moderno.</h1>
+          <p>Aplicación web con LocalStorage, búsqueda en tiempo real, estadísticas con Chart.js y diseño responsive inspirado en interfaces como Notion y Stripe.</p>
+          <div class="hero-actions"><a class="btn primary" href="dashboard.html">Ir al dashboard</a><a class="btn ghost" href="libros.html">Gestionar libros</a></div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
